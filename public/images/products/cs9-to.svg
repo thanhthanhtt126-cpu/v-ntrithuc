@@ -1,0 +1,8 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Toán 9 – Ôn Thi Vào 10">
+  <rect width="400" height="300" fill="#fff6ea"/>
+  <rect x="120" y="55" width="160" height="190" rx="10" fill="#fffdf9" stroke="#ecdcc4" stroke-width="4"/>
+  <path d="M140 90 h120 M140 115 h120 M140 140 h90" stroke="#ecdcc4" stroke-width="3"/>
+  <circle cx="255" cy="185" r="38" fill="#7cb88f"/>
+  <path d="M238 185 l12 14 l24 -30" stroke="#fffdf9" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="330" cy="70" r="10" fill="#f2c14e"/>
+</svg>

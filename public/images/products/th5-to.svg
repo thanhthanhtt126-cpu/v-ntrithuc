@@ -1,0 +1,9 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Toán Tư Duy Lớp 5">
+  <rect width="400" height="300" fill="#fff6ea"/>
+  <rect x="110" y="60" width="180" height="150" rx="14" fill="#e2704a"/>
+  <rect x="122" y="72" width="156" height="126" rx="8" fill="#fffdf9"/>
+  <text x="200" y="150" font-family="Be Vietnam Pro, sans-serif" font-size="56" font-weight="700" fill="#c85a38" text-anchor="middle">5</text>
+  <circle cx="150" cy="90" r="8" fill="#f2c14e"/>
+  <circle cx="250" cy="90" r="8" fill="#7cb88f"/>
+  <path d="M120 230 h30 M170 230 h30 M220 230 h30 M270 230 h10" stroke="#f6a9a4" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bé vui học cùng sách vở">
+  <g transform="translate(90,60)">
+    <rect x="0" y="40" width="220" height="150" rx="18" fill="#fffdf9"/>
+    <path d="M0 60 h220" stroke="#ecdcc4" stroke-width="3"/>
+    <path d="M110 40 v150" stroke="#ecdcc4" stroke-width="3"/>
+    <path d="M20 90 h70 M20 110 h70 M20 130 h50" stroke="#f6a9a4" stroke-width="6" stroke-linecap="round"/>
+    <path d="M130 90 h70 M130 110 h70 M130 130 h50" stroke="#7cb88f" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="180" cy="20" r="26" fill="#f2c14e"/>
+    <path d="M180 8 l4 10 l11 1 l-8 8 l2 11 l-9 -6 l-9 6 l2 -11 l-8 -8 l11 -1 z" fill="#fffdf9"/>
+  </g>
+  <circle cx="60" cy="70" r="14" fill="#f6a9a4"/>
+  <circle cx="345" cy="230" r="18" fill="#7cb88f"/>
+  <path d="M330 90 c0 -14 20 -14 20 0 c0 10 -20 22 -20 22 s-20 -12 -20 -22 c0 -14 20 -14 20 0 z" fill="#e2704a" transform="translate(-15,0) scale(0.9)"/>
+</svg>

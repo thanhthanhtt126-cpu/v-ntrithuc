@@ -1,0 +1,62 @@
+<section class="section" id="products">
+  <div class="container">
+    <div class="section-head">
+      <h2>Bộ tài liệu nổi bật</h2>
+      <p>
+        Chọn theo độ tuổi và lớp học của con — mỗi bộ đều có mục tiêu học tập rõ ràng, độ khó tăng dần theo từng
+        trang.
+      </p>
+    </div>
+
+    <div class="filter-tabs" role="tablist" aria-label="Lọc sản phẩm theo độ tuổi" id="filterTabs">
+      <% categories.forEach(function (cat, i) { %>
+      <button
+        class="filter-tab"
+        role="tab"
+        aria-pressed="<%= i === 0 ? 'true' : 'false' %>"
+        data-category="<%= cat.id %>"
+      >
+        <%= cat.label %>
+      </button>
+      <% }); %>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+      <% products.forEach(function (product) { %>
+      <article class="product-card" data-category="<%= product.category %>" data-id="<%= product.id %>">
+        <div class="product-card__media">
+          <img
+            src="<%= product.image %>"
+            alt="Ảnh minh họa bộ tài liệu <%= product.name %>"
+            width="400"
+            height="300"
+            loading="lazy"
+          />
+        </div>
+        <div class="product-card__body">
+          <span class="product-card__tag"><%= product.categoryLabel %></span>
+          <h3 class="product-card__name"><%= product.name %></h3>
+          <p class="product-card__desc"><%= product.description %></p>
+          <span class="product-card__pages"><%= product.pages %></span>
+          <div class="product-card__footer">
+            <div class="price">
+              <span class="price__now"><%= product.price.toLocaleString('vi-VN') %>đ</span>
+              <span class="price__was"><%= product.compareAtPrice.toLocaleString('vi-VN') %>đ</span>
+            </div>
+            <button
+              class="add-to-cart-btn"
+              data-add-to-cart
+              data-id="<%= product.id %>"
+              aria-label="Thêm <%= product.name %> vào giỏ hàng"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14M5 12h14"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </article>
+      <% }); %>
+    </div>
+  </div>
+</section>

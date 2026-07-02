@@ -1,0 +1,14 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bộ Mầm Non Vui Học">
+  <rect width="400" height="300" fill="#fff6ea"/>
+  <circle cx="330" cy="50" r="10" fill="#f2c14e"/>
+  <circle cx="60" cy="240" r="14" fill="#f6a9a4"/>
+  <g transform="translate(110,70)">
+    <rect x="0" y="20" width="180" height="140" rx="16" fill="#f6a9a4"/>
+    <rect x="10" y="10" width="180" height="140" rx="16" fill="#e2704a"/>
+    <path d="M100 20 v140" stroke="#fff6ea" stroke-width="4"/>
+    <path d="M25 45 h50 M25 65 h50 M25 85 h35" stroke="#fff6ea" stroke-width="4" stroke-linecap="round"/>
+    <path d="M125 45 h50 M125 65 h50 M125 85 h35" stroke="#fff6ea" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="150" cy="20" r="18" fill="#f2c14e"/>
+    <path d="M143 20 l5 6 l10 -12" stroke="#4a342a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

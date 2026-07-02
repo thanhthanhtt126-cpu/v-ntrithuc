@@ -1,0 +1,8 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tìm Bóng Của Bạn">
+  <rect width="400" height="300" fill="#fff6ea"/>
+  <circle cx="70" cy="60" r="12" fill="#f2c14e"/>
+  <circle cx="120" cy="150" r="34" fill="#e2704a"/>
+  <rect x="200" y="116" width="68" height="68" rx="14" fill="#f6a9a4"/>
+  <polygon points="330,110 360,180 300,180" fill="#7cb88f"/>
+  <path d="M120 220 q60 40 120 0" stroke="#c85a38" stroke-width="4" fill="none" stroke-dasharray="6 8" stroke-linecap="round"/>
+</svg>

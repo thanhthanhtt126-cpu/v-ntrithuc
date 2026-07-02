@@ -1,0 +1,36 @@
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a href="#top" class="logo">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M12 21c0-6 4-9 8-10-1 6-3 10-8 10Z" fill="#7cb88f"/>
+        <path d="M12 21c0-7-4-11-8-12 1 7 3 12 8 12Z" fill="#e2704a"/>
+      </svg>
+      <%= brand.name %>
+    </a>
+
+    <button class="nav-toggle icon-btn" id="navToggle" aria-expanded="false" aria-controls="mainNavLinks" aria-label="Mở menu điều hướng">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+
+    <nav class="main-nav" aria-label="Điều hướng chính">
+      <ul class="main-nav__links" id="mainNavLinks">
+        <li><a href="#products">Sản phẩm</a></li>
+        <li><a href="#why-choose">Vì sao chọn</a></li>
+        <li><a href="#testimonials">Đánh giá</a></li>
+        <li><a href="#footer-contact">Liên hệ</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="cartToggle" aria-haspopup="dialog" aria-controls="cartDrawer" aria-label="Mở giỏ hàng">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9" cy="21" r="1"/><circle cx="19" cy="21" r="1"/>
+          <path d="M2.5 3h2l2.6 12.4a2 2 0 0 0 2 1.6h8.4a2 2 0 0 0 2-1.6L21 8H6"/>
+        </svg>
+        <span class="cart-count" id="cartCount" hidden>0</span>
+      </button>
+    </div>
+  </div>
+</header>

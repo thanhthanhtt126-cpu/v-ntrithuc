@@ -1,0 +1,38 @@
+<footer class="site-footer" id="footer-contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4><%= brand.name %></h4>
+        <p>
+          Tài liệu học tập chuẩn chương trình, thiết kế bởi chuyên gia giáo dục — đồng hành cùng con từ Mầm non
+          đến THPT.
+        </p>
+      </div>
+      <div>
+        <h4>Liên kết</h4>
+        <ul>
+          <li><a href="#products">Sản phẩm</a></li>
+          <li><a href="#why-choose">Vì sao chọn</a></li>
+          <li><a href="#testimonials">Đánh giá</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Liên hệ</h4>
+        <ul>
+          <li>
+            <a href="https://zalo.me/<%= contact.zaloIntlPhone %>" target="_blank" rel="noopener">
+              Zalo: <%= contact.zaloPhone %>
+            </a>
+          </li>
+          <li><a href="mailto:<%= contact.email %>"><%= contact.email %></a></li>
+          <li>
+            <a href="<%= contact.fanpageUrl %>" target="_blank" rel="noopener">Fanpage <%= brand.name %></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <%= year %> <%= brand.name %>. Đã đăng ký bản quyền nội dung.
+    </div>
+  </div>
+</footer>

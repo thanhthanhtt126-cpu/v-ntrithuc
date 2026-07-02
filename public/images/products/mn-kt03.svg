@@ -1,0 +1,15 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tô Màu Sáng Tạo">
+  <rect width="400" height="300" fill="#fff6ea"/>
+  <g transform="translate(120,60)">
+    <rect x="0" y="0" width="160" height="120" rx="12" fill="#ffffff" stroke="#ecdcc4" stroke-width="4"/>
+    <path d="M20 90 q20 -60 60 -60 q40 0 60 60" stroke="#e2704a" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <circle cx="60" cy="40" r="10" fill="#f2c14e"/>
+    <circle cx="100" cy="40" r="10" fill="#7cb88f"/>
+  </g>
+  <g transform="translate(150,190) rotate(-25)">
+    <rect x="0" y="0" width="90" height="16" rx="8" fill="#f6a9a4"/>
+    <polygon points="90,0 106,8 90,16" fill="#4a342a"/>
+  </g>
+  <circle cx="60" cy="50" r="10" fill="#f6a9a4"/>
+  <circle cx="340" cy="230" r="12" fill="#f2c14e"/>
+</svg>

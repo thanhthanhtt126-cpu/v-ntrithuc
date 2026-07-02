@@ -1,0 +1,9 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Toán Cơ Bản Lớp 3">
+  <rect width="400" height="300" fill="#fff6ea"/>
+  <rect x="100" y="70" width="200" height="140" rx="14" fill="#f6a9a4"/>
+  <rect x="112" y="82" width="176" height="116" rx="8" fill="#fffdf9"/>
+  <text x="155" y="160" font-family="Be Vietnam Pro, sans-serif" font-size="48" font-weight="700" fill="#e2704a" text-anchor="middle">3</text>
+  <text x="245" y="160" font-family="Be Vietnam Pro, sans-serif" font-size="40" font-weight="700" fill="#7cb88f" text-anchor="middle">+</text>
+  <circle cx="330" cy="60" r="10" fill="#f2c14e"/>
+  <circle cx="70" cy="230" r="10" fill="#f2c14e"/>
+</svg>

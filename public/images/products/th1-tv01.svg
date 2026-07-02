@@ -1,0 +1,10 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tập Viết Lớp 1">
+  <rect width="400" height="300" fill="#fff6ea"/>
+  <rect x="110" y="70" width="180" height="130" rx="14" fill="#fffdf9" stroke="#ecdcc4" stroke-width="4"/>
+  <path d="M120 110 h160 M120 140 h160 M120 170 h100" stroke="#ecdcc4" stroke-width="2"/>
+  <text x="200" y="150" font-family="Mali, cursive" font-size="46" font-weight="700" fill="#e2704a" text-anchor="middle">Aa</text>
+  <g transform="translate(250,190) rotate(-20)">
+    <rect x="0" y="0" width="80" height="14" rx="7" fill="#f2c14e"/>
+    <polygon points="80,0 94,7 80,14" fill="#4a342a"/>
+  </g>
+</svg>

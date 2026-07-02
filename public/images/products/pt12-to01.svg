@@ -1,0 +1,9 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Luyện Đề Toán 12">
+  <rect width="400" height="300" fill="#fff6ea"/>
+  <polygon points="200,60 320,105 200,150 80,105" fill="#e2704a"/>
+  <polygon points="200,150 320,105 320,140 200,185" fill="#c85a38"/>
+  <rect x="196" y="150" width="8" height="70" fill="#c85a38"/>
+  <circle cx="200" cy="220" r="10" fill="#f2c14e"/>
+  <circle cx="80" cy="200" r="10" fill="#f6a9a4"/>
+  <circle cx="320" cy="200" r="10" fill="#7cb88f"/>
+</svg>
